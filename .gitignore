@@ -2,3 +2,7 @@ venv
 frontend/.env.local
 config.py
 frontend/node_modules
+.DS_Store
+.idea/
+__pycache__/
+*.pyc
